@@ -1,0 +1,34 @@
+# ===================================================
+# Dev Batch Proj — Backend Python Dependencies
+# Python 3.11 이상 필요
+# ===================================================
+
+# Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+starlette>=0.40.0
+
+# ORM / DB
+sqlalchemy>=2.0.0
+alembic>=1.13.0
+psycopg[binary]>=3.1.0       # PostgreSQL 드라이버
+python-oracledb>=2.3.0       # Oracle 드라이버 (Oracle DB 사용 시 필요)
+
+# Validation / Settings
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.0
+
+# Security
+cryptography>=42.0.0          # DB 패스워드 암호화
+
+# Scheduler
+apscheduler>=3.10.0
+
+# HTTP Client (외부 연결 테스트용)
+httpx>=0.27.0
+
+# ───────────────────────────────────────
+# 개발/테스트 전용 (프로덕션 불필요)
+# pip install -r requirements-dev.txt
+# ───────────────────────────────────────

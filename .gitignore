@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg
+
+# 환경 변수 (절대 커밋 금지)
+.env
+!.env.example
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.tsbuildinfo
+*.tsbuildinfo
+
+# 로그
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
+
+# ZIP
+*.zip
